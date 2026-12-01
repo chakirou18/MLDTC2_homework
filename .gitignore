@@ -1,7 +1,19 @@
 # Byte-compiled / optimized / DLL files
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+data/
+data.zip
 __pycache__/
 *.py[codz]
 *$py.class
+
+*.onnx
+*.onnx.data
+sample.jpeg
+__pycache__/
+.venv/
+.ipynb_checkpoints/
 
 # C extensions
 *.so
